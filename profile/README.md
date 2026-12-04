@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://expotion.tech/"><img src="logo.png" width="112" height="112" alt="Логотип Expotion"></a>
+  <a href="https://expotion.tech/"><img src="expotion-green-white.png" width="112" height="112" alt="Логотип Expotion"></a>
 </p>
 
 <h1 align="center">Expotion</h1>
